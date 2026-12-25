@@ -1,10 +1,20 @@
 # Day 1: The alert queue
 
-What I built: ...
+What I built:A Python script (day-01/alert_queue.py) using soc_data (set 6, Fresh Mart, Hyderabad, day 2026-12-01) to generate the SOC data files and read data/alerts.json, displaying the queue count, first alert, severity breakdown, and a sorted summary table by rule and severity.
 
-What it printed: ...
 
-What I learned: ...
+What it printed:Company: Fresh Mart, Hyderabad (set 6), day 2026-12-01
+Alerts in the queue: 16
+First alert: {'time': '02:33:12', 'rule': 'Night sign-in', 'severity': 'medium', 'host': ...}
+By severity: {'medium': 9, 'low': 7}
+  8 medium Large upload
+  4 low    Failed sign-in
+  3 low    Scanner seen
+  1 medium Night sign-in
+Summary: 16 alerts: 0 high, 9 medium, 7 low
+
+
+What I learned:A SOC (Security Operations Center) is the team that watches alerts and decides what is real; I also learned how to load JSON alert queues in Python, use Counter to group alerts by severity and rule, and format a quick triage summary
 
 ![output](output_day1.png)
 
