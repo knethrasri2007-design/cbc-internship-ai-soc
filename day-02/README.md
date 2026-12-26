@@ -1,10 +1,11 @@
 # Day 2: Triage: what first?
 
-What I built: ...
+What I built:A Python alert-triage script (day-02/triage.py) that scores SOC alerts using severity, host value, and blocklist matches, ranks the top 5 alerts, and summarizes low-score noise.
+What it printed: Top 5 alerts all scored 15 (Night sign-in on db-01 from 192.0.2.200 at 02:33:12, followed by four Large upload alerts on db-01 from 198.51.100.200); Summary: top alert 'Night sign-in' (score 15); 6 of 16 alerts are low-score noise.
 
-What it printed: ...
+What it printed:Top 5 alerts all scored 15 (Night sign-in on db-01 from 192.0.2.200 at 02:33:12, followed by four Large upload alerts on db-01 from 198.51.100.200); Summary: top alert 'Night sign-in' (score 15); 6 of 16 alerts are low-score noise.
 
-What I learned: ...
+What I learned:Combining severity, asset criticality, and blocklist hits helps surface high-priority alerts faster and separate low-score noise from real incidents.
 
 ![output](output_day2.png)
 
