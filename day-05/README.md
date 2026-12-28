@@ -1,10 +1,10 @@
 # Day 5: Web attacks
 
-What I built: ...
+What I built:Python script (day-05/web_attacks.py) to detect SQL injection, XSS, and path traversal patterns in web logs for set 6 and summarize hits by type and source IP.
 
-What it printed: ...
+What it printed:Hits per type: none / Summary: 0 attack requests (0 types)
 
-What I learned: ...
+What I learned: SQL injection, XSS, and path traversal leave identifiable patterns in web logs, and regex-based log checks return zero hits cleanly when no patterns match.
 
 ![output](output_day5.png)
 
