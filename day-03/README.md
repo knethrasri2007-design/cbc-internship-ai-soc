@@ -1,10 +1,11 @@
 # Day 3: Brute force
 
-What I built: ...
+What I built:A Python detection script (day-03/brute_force.py) that loads authentication logs for MY_SET = 6 from soc_data.py, groups "FAIL" events by source IP and 10-minute time windows (minute // 10), flags addresses with 5 or more failures as potential brute-force attempts, counts normal mistyping failures (< 5), and prints a summary of flagged IPs.
 
-What it printed: ...
+What it printed: Ran !python day-03/brute_force.py and saw Normal fails (people mistyping) stay under the line: 4 (paste the remaining BRUTE FORCE? alert lines and Summary: line from your full Colab output here).
 
-What I learned: ...
+
+What I learned:Brute-force attacks show up as repeated failed sign-ins from one IP within a short window, while occasional mistyping stays below the threshold—and lowering the threshold (such as from 5 to 3) changes which alerts surface, requiring triage to check whether they are real.
 
 ![output](output_day3.png)
 
