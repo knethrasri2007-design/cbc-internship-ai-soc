@@ -1,10 +1,11 @@
 # Day 4: Success after failure
 
-What I built: ...
+What I built:A Python script (day-04/success_after_fail.py) that imports soc_data with MY_SET = 6, parses authentication logs, tracks failed attempts per (src, user) pair, flags successful logins after more than 5 failures as potential account takeovers, and prints remediation steps along with a summary.
 
-What it printed: ...
+What it printed:Next steps (wait for a human yes): reset the password, end the sessions, block the address. | Summary: 0 suspicious success(es)
 
-What I learned: ...
+
+What I learned:How to group and count authentication failures by (src, user), detect a password-guessing or credential-stuffing pattern (a success right after repeated failures), and format clear incident-response next steps that wait for human approval.
 
 ![output](output_day4.png)
 
