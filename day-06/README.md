@@ -1,10 +1,13 @@
 # Day 6: Threat intel
 
-What I built: ...
+What I built: A Python script (day-06/threat_intel.py) using MY_SET = 6 and soc_data that loads authentication, web, and firewall logs (src/dst IPs) and cross-checks every seen address against a shared team blocklist set (hits = sorted(ip for ip in seen if ip in bl)), tracking which log sources each IP appeared in and printing match summaries.
 
-What it printed: ...
+What it printed: Blocklist size: 12 | addresses seen today: 247
+No match does NOT mean safe: a new attacker is on no list yet.
+Summary: 0 blocklist match(es)
 
-What I learned: ...
+
+What I learned:Automated blocklist correlation scales across hundreds of addresses (247 seen vs. 12 on the list), and grouping IPs by log source (auth, web, fw) makes pivoting easier—but a zero-hit result is a coverage limit, not proof of safety, because novel or unlisted attackers won't appear in static threat intel yet.
 
 ![output](output_day6.png)
 
