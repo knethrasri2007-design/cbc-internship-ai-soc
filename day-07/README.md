@@ -1,10 +1,10 @@
 # Day 7: One timeline
 
-What I built: ...
+What I built:A Python timeline script (day-07/timeline.py) that correlates auth, firewall, and web logs for set 6 around suspect IP 198.51.100.200 and host db-01.
 
-What it printed: ...
+What it printed: 13 events from 02:33:12 to 17:31:33—an SSH login by farah (192.0.2.200), repeated outbound firewall transfers to 198.51.100.200, and web GET requests (/checkout, /, /menu, plus 1 more).
 
-What I learned: ...
+What I learned: Pivoting from a large outbound transfer to correlate authentication, firewall, and web logs reconstructs an incident timeline in chronological order.
 
 ![output](output_day7.png)
 
