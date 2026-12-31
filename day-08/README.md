@@ -1,10 +1,13 @@
 # Day 8: MITRE ATT&CK
 
-What I built: ...
+What I built:A Python script (day-08/attack_map.py) that analyzes SOC logs (auth, web, and fw for set 6) and maps detected activity to MITRE ATT&CK technique IDs.
 
-What it printed: ...
+What it printed:1078  Valid Accounts (odd hour)              because a real account signed in at night
+T1048  Exfiltration Over Alternative Protocol because 8 large uploads to one outside address
+Summary: 2 findings mapped to T1048, T1078
 
-What I learned: ...
+
+What I learned:MITRE ATT&CK provides shared technique IDs and names to map suspicious log findings consistently.
 
 ![output](output_day8.png)
 
