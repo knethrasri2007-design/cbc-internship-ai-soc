@@ -1,10 +1,12 @@
 # Day 9: Data leaving the company
 
-What I built: ...
+What I built: A Python script (day-09/exfil.py) that loads firewall logs from soc_data (MY_SET = 6), sums outbound bytes per (host, dst) pair, computes a typical/median-style baseline byte total, flags flows exceeding 1,000,000 bytes (sorted largest first), and prints a summary of flagged exfiltration candidates
 
-What it printed: ...
+What it printed:Typical host-to-address total: 17,199 bytes
+  EXFIL? db-01 sent 6.9 MB to 198.51.100.200
+Summary: 1 flagged flow(s); biggest db-01 -> 198.51.100.200 6.9 MB
 
-What I learned: ...
+What I learned:How to aggregate bytes per host and outside destination address from firewall logs to spot potential data exfiltration, compare abnormal transfers against a typical baseline, and flag unusually large outbound flows.
 
 ![output](output_day9.png)
 
